@@ -1,0 +1,15 @@
+# Locally generated outputs (the supplied, archived run in training_500k/ is intentionally tracked)
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+*.log
+# Keep archived text test_log.txt tracked, but ignore new local experiments.
+local_runs/
+scratch/
