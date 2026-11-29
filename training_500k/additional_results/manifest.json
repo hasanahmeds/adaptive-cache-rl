@@ -1,0 +1,21 @@
+{
+  "Additional_Results_and_Graphs.pdf": "c5ffdff783cc12fe2b9f46b44cf656f1fe7e6c6157722ab5c4e3a57f6ca31231",
+  "analysis_checks.json": "1a80ac03defe9083dc207ff3b37ccfb44cf8fb7a42c36f69730c0b23458915cc",
+  "figures/01_seed_variability.png": "b54aa9eb49c20c7fdc3e6cd5c88f8233587bfb365c29b5fb3728b360c6af0c14",
+  "figures/02_factorial_intervals.png": "b4dddebc3a93db11b335bba128034431a247136405bacac9a326b8a25cfb54de",
+  "figures/03_misses_vs_lru.png": "0bef5c6788af50ea7f8b6ed86f1439855c12775f930f813086e490b7e931374a",
+  "figures/04_capacity_heatmap.png": "67685e6e656a38aca0a776429997812c8cb16b16a1bcc9e1ee1a9a660e220887",
+  "figures/05_transfer_seed_sensitivity.png": "38853d2109cff0b1eb6be7d61fffc6f39f7d76cb7ea354fee7b53c1922ab5933",
+  "figures/06_training_by_workload.png": "4dcc8e71ef927322e6059773b051cfab89c11eb9cc08040bb4b86018f27274ec",
+  "figures/07_cost_sensitivity.png": "db766a217a2d6c7ebc14fd68457875246dc24d7fe86b31a61aa8f048aee6fe08",
+  "figures/08_memory.png": "3a1ef8e777b9373143d0ea9a35acc8cacb9b028aa576cb841fd848fc7a9756aa",
+  "tables/capacity_relative_to_lru.csv": "f63f3ca5a5c76cdbdd3a41aadf5ccd93697213ec53e9e80d940d55ee19dc8eda",
+  "tables/capacity_transfer_by_trace.csv": "86ebbe5625adeacf3f1a44ceddfe0b9bb67ee7c5477f6844913db4957477375b",
+  "tables/capacity_transfer_seed_means.csv": "cb12aea4873d0e1d50ee9f62f6b925b7f27ed0777cf4259557803f341140db3a",
+  "tables/larger_cache_seed_changes.csv": "3fd776aed2d8b9199f3eec49d2e11fa948262543175d5b49d9b694c7d06bb446",
+  "tables/memory_kib.csv": "6c8ed7ac7f94e0bee1e68be218c071f29ab036d9e4b85f33a0e2cf456f46bad2",
+  "tables/paired_baseline_gains.csv": "4db652c0af48cbe03a3f16f4737ac30d02b10ea77086b273968aa13a5c58e8e8",
+  "tables/policy_seed_means.csv": "87d7cc852c50d46688a9fb2c9969eea0c5131a69a23df0fb2822baacf96083a1",
+  "tables/policy_seed_summary.csv": "44338d9d9519ddb7c5cdcaa6aa2ed215a9bb87b22fccba39fe5f1f6535da0df5",
+  "tables/training_by_workload.csv": "2b0e1d338200ead98a0e3669d446c817aa4e842eb5890f58d904f1b28e43da49"
+}

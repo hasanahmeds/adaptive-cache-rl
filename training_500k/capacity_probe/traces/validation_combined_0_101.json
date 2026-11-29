@@ -1,0 +1,86 @@
+{
+  "trace_id": "validation_combined_0_101",
+  "split": "validation",
+  "family": "combined",
+  "index": 101,
+  "seed_key": [
+    2202,
+    0,
+    3,
+    101
+  ],
+  "interval": 1000,
+  "scan_length": 48,
+  "generation_seconds": 0.06778672600012214,
+  "events": [
+    {
+      "index": 500,
+      "type": "scan_start"
+    },
+    {
+      "index": 548,
+      "type": "scan_end"
+    },
+    {
+      "index": 1000,
+      "type": "shift"
+    },
+    {
+      "index": 1500,
+      "type": "scan_start"
+    },
+    {
+      "index": 1548,
+      "type": "scan_end"
+    },
+    {
+      "index": 2000,
+      "type": "shift"
+    },
+    {
+      "index": 2500,
+      "type": "scan_start"
+    },
+    {
+      "index": 2548,
+      "type": "scan_end"
+    },
+    {
+      "index": 3000,
+      "type": "shift"
+    },
+    {
+      "index": 3500,
+      "type": "scan_start"
+    },
+    {
+      "index": 3548,
+      "type": "scan_end"
+    },
+    {
+      "index": 4000,
+      "type": "shift"
+    },
+    {
+      "index": 4500,
+      "type": "scan_start"
+    },
+    {
+      "index": 4548,
+      "type": "scan_end"
+    },
+    {
+      "index": 5000,
+      "type": "shift"
+    },
+    {
+      "index": 5500,
+      "type": "scan_start"
+    },
+    {
+      "index": 5548,
+      "type": "scan_end"
+    }
+  ],
+  "sha256": "8c79b3befbd25d38d58f51ad54ec10dd1ddb4fa3f8e8b41aebee992bcb6e9cd5"
+}

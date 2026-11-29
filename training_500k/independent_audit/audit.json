@@ -1,0 +1,15 @@
+{
+  "manifest_files_verified": 1086,
+  "validation_events.csv_rows_verified": 748,
+  "validation_event_bins.csv_rows_verified": 5984,
+  "validation_score_rows_verified": 136,
+  "test_events.csv_rows_verified": 2516,
+  "test_event_bins.csv_rows_verified": 19227,
+  "test_score_rows_verified": 340,
+  "passed": true,
+  "models_verified": 12,
+  "training_pairing_verified": true,
+  "factorial_effects_recomputed": true,
+  "cost_sensitivity_recomputed": true,
+  "historical_cross_runtime_training_cause": "unresolved"
+}

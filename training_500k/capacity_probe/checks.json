@@ -1,0 +1,298 @@
+{
+  "passed": true,
+  "score_rows": 384,
+  "new_training_requests": 0,
+  "matched_trace_hashes": true,
+  "raw_hits_verified": true,
+  "belady_total_bound": true,
+  "checks": [
+    {
+      "condition": "A",
+      "seed": 0,
+      "capacity": 16,
+      "weights_unchanged": true,
+      "score_equivariance_passed": true,
+      "trained_size_control": false
+    },
+    {
+      "condition": "A",
+      "seed": 0,
+      "capacity": 32,
+      "weights_unchanged": true,
+      "score_equivariance_passed": true,
+      "trained_size_control": true
+    },
+    {
+      "condition": "A",
+      "seed": 0,
+      "capacity": 64,
+      "weights_unchanged": true,
+      "score_equivariance_passed": true,
+      "trained_size_control": false
+    },
+    {
+      "condition": "B",
+      "seed": 0,
+      "capacity": 16,
+      "weights_unchanged": true,
+      "score_equivariance_passed": true,
+      "trained_size_control": false
+    },
+    {
+      "condition": "B",
+      "seed": 0,
+      "capacity": 32,
+      "weights_unchanged": true,
+      "score_equivariance_passed": true,
+      "trained_size_control": true
+    },
+    {
+      "condition": "B",
+      "seed": 0,
+      "capacity": 64,
+      "weights_unchanged": true,
+      "score_equivariance_passed": true,
+      "trained_size_control": false
+    },
+    {
+      "condition": "C",
+      "seed": 0,
+      "capacity": 16,
+      "weights_unchanged": true,
+      "score_equivariance_passed": true,
+      "trained_size_control": false
+    },
+    {
+      "condition": "C",
+      "seed": 0,
+      "capacity": 32,
+      "weights_unchanged": true,
+      "score_equivariance_passed": true,
+      "trained_size_control": true
+    },
+    {
+      "condition": "C",
+      "seed": 0,
+      "capacity": 64,
+      "weights_unchanged": true,
+      "score_equivariance_passed": true,
+      "trained_size_control": false
+    },
+    {
+      "condition": "D",
+      "seed": 0,
+      "capacity": 16,
+      "weights_unchanged": true,
+      "score_equivariance_passed": true,
+      "trained_size_control": false
+    },
+    {
+      "condition": "D",
+      "seed": 0,
+      "capacity": 32,
+      "weights_unchanged": true,
+      "score_equivariance_passed": true,
+      "trained_size_control": true
+    },
+    {
+      "condition": "D",
+      "seed": 0,
+      "capacity": 64,
+      "weights_unchanged": true,
+      "score_equivariance_passed": true,
+      "trained_size_control": false
+    },
+    {
+      "condition": "A",
+      "seed": 1,
+      "capacity": 16,
+      "weights_unchanged": true,
+      "score_equivariance_passed": true,
+      "trained_size_control": false
+    },
+    {
+      "condition": "A",
+      "seed": 1,
+      "capacity": 32,
+      "weights_unchanged": true,
+      "score_equivariance_passed": true,
+      "trained_size_control": true
+    },
+    {
+      "condition": "A",
+      "seed": 1,
+      "capacity": 64,
+      "weights_unchanged": true,
+      "score_equivariance_passed": true,
+      "trained_size_control": false
+    },
+    {
+      "condition": "B",
+      "seed": 1,
+      "capacity": 16,
+      "weights_unchanged": true,
+      "score_equivariance_passed": true,
+      "trained_size_control": false
+    },
+    {
+      "condition": "B",
+      "seed": 1,
+      "capacity": 32,
+      "weights_unchanged": true,
+      "score_equivariance_passed": true,
+      "trained_size_control": true
+    },
+    {
+      "condition": "B",
+      "seed": 1,
+      "capacity": 64,
+      "weights_unchanged": true,
+      "score_equivariance_passed": true,
+      "trained_size_control": false
+    },
+    {
+      "condition": "C",
+      "seed": 1,
+      "capacity": 16,
+      "weights_unchanged": true,
+      "score_equivariance_passed": true,
+      "trained_size_control": false
+    },
+    {
+      "condition": "C",
+      "seed": 1,
+      "capacity": 32,
+      "weights_unchanged": true,
+      "score_equivariance_passed": true,
+      "trained_size_control": true
+    },
+    {
+      "condition": "C",
+      "seed": 1,
+      "capacity": 64,
+      "weights_unchanged": true,
+      "score_equivariance_passed": true,
+      "trained_size_control": false
+    },
+    {
+      "condition": "D",
+      "seed": 1,
+      "capacity": 16,
+      "weights_unchanged": true,
+      "score_equivariance_passed": true,
+      "trained_size_control": false
+    },
+    {
+      "condition": "D",
+      "seed": 1,
+      "capacity": 32,
+      "weights_unchanged": true,
+      "score_equivariance_passed": true,
+      "trained_size_control": true
+    },
+    {
+      "condition": "D",
+      "seed": 1,
+      "capacity": 64,
+      "weights_unchanged": true,
+      "score_equivariance_passed": true,
+      "trained_size_control": false
+    },
+    {
+      "condition": "A",
+      "seed": 2,
+      "capacity": 16,
+      "weights_unchanged": true,
+      "score_equivariance_passed": true,
+      "trained_size_control": false
+    },
+    {
+      "condition": "A",
+      "seed": 2,
+      "capacity": 32,
+      "weights_unchanged": true,
+      "score_equivariance_passed": true,
+      "trained_size_control": true
+    },
+    {
+      "condition": "A",
+      "seed": 2,
+      "capacity": 64,
+      "weights_unchanged": true,
+      "score_equivariance_passed": true,
+      "trained_size_control": false
+    },
+    {
+      "condition": "B",
+      "seed": 2,
+      "capacity": 16,
+      "weights_unchanged": true,
+      "score_equivariance_passed": true,
+      "trained_size_control": false
+    },
+    {
+      "condition": "B",
+      "seed": 2,
+      "capacity": 32,
+      "weights_unchanged": true,
+      "score_equivariance_passed": true,
+      "trained_size_control": true
+    },
+    {
+      "condition": "B",
+      "seed": 2,
+      "capacity": 64,
+      "weights_unchanged": true,
+      "score_equivariance_passed": true,
+      "trained_size_control": false
+    },
+    {
+      "condition": "C",
+      "seed": 2,
+      "capacity": 16,
+      "weights_unchanged": true,
+      "score_equivariance_passed": true,
+      "trained_size_control": false
+    },
+    {
+      "condition": "C",
+      "seed": 2,
+      "capacity": 32,
+      "weights_unchanged": true,
+      "score_equivariance_passed": true,
+      "trained_size_control": true
+    },
+    {
+      "condition": "C",
+      "seed": 2,
+      "capacity": 64,
+      "weights_unchanged": true,
+      "score_equivariance_passed": true,
+      "trained_size_control": false
+    },
+    {
+      "condition": "D",
+      "seed": 2,
+      "capacity": 16,
+      "weights_unchanged": true,
+      "score_equivariance_passed": true,
+      "trained_size_control": false
+    },
+    {
+      "condition": "D",
+      "seed": 2,
+      "capacity": 32,
+      "weights_unchanged": true,
+      "score_equivariance_passed": true,
+      "trained_size_control": true
+    },
+    {
+      "condition": "D",
+      "seed": 2,
+      "capacity": 64,
+      "weights_unchanged": true,
+      "score_equivariance_passed": true,
+      "trained_size_control": false
+    }
+  ]
+}

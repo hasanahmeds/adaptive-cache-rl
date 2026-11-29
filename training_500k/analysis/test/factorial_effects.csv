@@ -1,0 +1,57 @@
+metric,family,contrast,mean_difference_pp,ci_low_pp,ci_high_pp,training_seeds,traces,interval_note
+overall_hit_rate,combined,"D-B (training, enhanced)",10.923333333333336,2.8324166666666635,23.22333333333334,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+overall_hit_rate,combined,"C-A (training, basic)",0.7255555555555533,-1.7916388888888908,3.0945833333333317,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+overall_hit_rate,combined,"D-C (features, ordered)",0.5922222222222235,-0.6635555555555558,1.9388888888888907,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+overall_hit_rate,combined,"B-A (features, shuffled)",-9.605555555555556,-21.633333333333336,-2.0452500000000002,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+overall_hit_rate,combined,interaction (D-C)-(B-A),10.19777777777778,1.7992500000000036,22.155249999999985,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+overall_hit_rate,combined,D-WindowLFU,0.9966666666666673,-1.6555555555555546,2.7367222222222187,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+overall_hit_rate,combined,D-LRU,1.3066666666666664,0.19761111111111432,2.5900000000000003,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+overall_hit_rate,scan,"D-B (training, enhanced)",-1.911111111111111,-6.559083333333334,2.866722222222228,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+overall_hit_rate,scan,"C-A (training, basic)",-4.808888888888888,-5.769055555555555,-3.7306944444444463,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+overall_hit_rate,scan,"D-C (features, ordered)",-1.3388888888888888,-2.2880000000000003,-0.49777777777777704,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+overall_hit_rate,scan,"B-A (features, shuffled)",-4.236666666666666,-9.154444444444444,1.2049166666666637,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+overall_hit_rate,scan,interaction (D-C)-(B-A),2.897777777777778,-2.8367500000000003,8.40777777777778,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+overall_hit_rate,scan,D-WindowLFU,-6.774444444444446,-7.235555555555556,-6.463138888888892,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+overall_hit_rate,scan,D-LRU,4.335555555555557,3.6097777777777806,4.9834444444444435,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+overall_hit_rate,shift,"D-B (training, enhanced)",3.043333333333333,-1.8433333333333322,9.248027777777772,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+overall_hit_rate,shift,"C-A (training, basic)",0.8233333333333337,-1.982277777777777,3.5807777777777763,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+overall_hit_rate,shift,"D-C (features, ordered)",-0.34666666666666623,-2.0844444444444443,2.3488055555555523,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+overall_hit_rate,shift,"B-A (features, shuffled)",-2.5666666666666655,-7.279027777777778,0.9978333333333325,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+overall_hit_rate,shift,interaction (D-C)-(B-A),2.2199999999999993,-1.1433333333333346,9.067777777777781,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+overall_hit_rate,shift,D-WindowLFU,0.8499999999999968,-2.000333333333335,3.690249999999997,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+overall_hit_rate,shift,D-LRU,3.2966666666666673,2.373277777777777,4.325722222222226,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+overall_hit_rate,stationary,"D-B (training, enhanced)",-4.997777777777778,-5.967805555555557,-3.576250000000002,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+overall_hit_rate,stationary,"C-A (training, basic)",-3.775555555555555,-4.85725,-2.8664166666666686,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+overall_hit_rate,stationary,"D-C (features, ordered)",-2.4500000000000006,-3.130222222222229,-1.4394999999999971,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+overall_hit_rate,stationary,"B-A (features, shuffled)",-1.2277777777777772,-3.1035000000000004,0.33700000000000035,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+overall_hit_rate,stationary,interaction (D-C)-(B-A),-1.222222222222223,-3.0666666666666664,0.013416666666666324,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+overall_hit_rate,stationary,D-WindowLFU,-6.368888888888885,-6.891166666666663,-5.79777777777777,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+overall_hit_rate,stationary,D-LRU,5.867777777777775,5.287638888888888,6.538416666666665,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+post_shift_hit_rate,combined,"D-B (training, enhanced)",26.229745370370377,11.943359374999998,41.52777777777777,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+post_shift_hit_rate,combined,"C-A (training, basic)",13.423032407407403,10.546875000000004,17.16153067129629,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+post_shift_hit_rate,combined,"D-C (features, ordered)",2.314814814814815,-0.5800057870370364,6.6145833333333295,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+post_shift_hit_rate,combined,"B-A (features, shuffled)",-10.491898148148147,-23.770833333333336,2.1440972222222245,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+post_shift_hit_rate,combined,interaction (D-C)-(B-A),12.80671296296296,-0.8072916666666697,27.714916087962965,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+post_shift_hit_rate,combined,D-WindowLFU,17.22800925925926,15.384548611111114,19.100911458333332,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+post_shift_hit_rate,combined,D-LRU,-2.5462962962962967,-3.776041666666665,-1.2380642361111134,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+post_shift_hit_rate,shift,"D-B (training, enhanced)",16.903935185185183,6.469907407407405,28.44639756944445,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+post_shift_hit_rate,shift,"C-A (training, basic)",14.96238425925926,11.90104166666667,18.336299189814824,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+post_shift_hit_rate,shift,"D-C (features, ordered)",2.26851851851852,0.7463831018518553,5.36458333333333,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+post_shift_hit_rate,shift,"B-A (features, shuffled)",0.3269675925925952,-9.003472222222216,10.193865740740744,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+post_shift_hit_rate,shift,interaction (D-C)-(B-A),1.9415509259259247,-7.887731481481482,10.661024305555552,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+post_shift_hit_rate,shift,D-WindowLFU,18.97858796296297,18.315827546296294,19.710720486111114,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+post_shift_hit_rate,shift,D-LRU,-3.1481481481481457,-3.5679253472222188,-2.447627314814807,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+post_scan_hit_rate,combined,"D-B (training, enhanced)",5.452789533933731,-12.15772633272059,22.210374629502965,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+post_scan_hit_rate,combined,"C-A (training, basic)",-9.936149823301417,-11.88790089679283,-7.543835336036063,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+post_scan_hit_rate,combined,"D-C (features, ordered)",0.6874821876425022,-2.0904475889192886,2.812448937908505,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+post_scan_hit_rate,combined,"B-A (features, shuffled)",-14.701457169592647,-31.977124183006538,4.868075980392157,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+post_scan_hit_rate,combined,interaction (D-C)-(B-A),15.388939357235145,-2.000934436274505,30.599477504179973,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+post_scan_hit_rate,combined,D-WindowLFU,-11.639093137254902,-12.80848153214774,-10.325937627655229,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+post_scan_hit_rate,combined,D-LRU,3.1699138594391254,1.3909200913892688,4.804125816993467,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+post_scan_hit_rate,scan,"D-B (training, enhanced)",2.999105340025542,-11.130248049990032,15.592928056813504,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+post_scan_hit_rate,scan,"C-A (training, basic)",-8.919787925273482,-10.62642300217857,-6.790054838953958,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+post_scan_hit_rate,scan,"D-C (features, ordered)",0.32327955362441896,-1.527770766020462,2.050070300583371,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+post_scan_hit_rate,scan,"B-A (features, shuffled)",-11.595613711674607,-24.353369660090536,4.7818083694676945,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+post_scan_hit_rate,scan,interaction (D-C)-(B-A),11.918893265299024,-3.0986919981060583,24.174366412828295,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+post_scan_hit_rate,scan,D-WindowLFU,-10.698030689918273,-11.688155774602855,-9.733932477595658,3,5,exploratory crossed bootstrap; not multiplicity adjusted
+post_scan_hit_rate,scan,D-LRU,2.704941672512258,1.0588714155896606,4.367496497073662,3,5,exploratory crossed bootstrap; not multiplicity adjusted

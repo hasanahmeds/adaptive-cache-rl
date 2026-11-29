@@ -1,0 +1,27 @@
+{
+  "capacities": [
+    16,
+    32,
+    64
+  ],
+  "trained_capacity": 32,
+  "catalog": 256,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "conditions": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "validation_indices": [
+    100,
+    101
+  ],
+  "new_training_requests": 0,
+  "trace_length": 6000,
+  "note": "Rebuild action/observation spaces and copy all trained tensors. No gradient updates. These indices repeat the earlier optional probe in progress mode."
+}

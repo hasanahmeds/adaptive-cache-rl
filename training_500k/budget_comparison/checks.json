@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "paired_score_rows": 340,
+  "all_trace_hashes_match": true,
+  "classical_baseline_rows_unchanged": 100,
+  "previous_training_requests_per_model": 100000,
+  "current_training_requests_per_model": 500000,
+  "exploration_decay_requests": 30000,
+  "reference": {
+    "reference_label": "Historical fresh_capacity_v1, 100,000 training requests/model",
+    "archive_filename": "fresh_capacity_v1_results(1).zip",
+    "archive_sha256": "1607716971bdbdbecdc490cfffb38a0fb128634dcadb72e103445c5491219da4",
+    "reference_scores_sha256": "8735bb55bc4ee12ffcbe3ca96d46c13722b87524661fa070d7439f96060d8da6",
+    "train_steps": 100000,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "original_training_device": "cpu",
+    "original_torch": "2.14.1+cpu",
+    "original_python": "3.13.18",
+    "scope": "Saved evaluation scores only. No historical model weights are loaded. This is not a new untouched test set."
+  },
+  "interpretation": "Historical descriptive comparison, not a within-run checkpoint experiment or causal proof. Same seeds are not additional independent seeds. Test traces were previously examined."
+}
