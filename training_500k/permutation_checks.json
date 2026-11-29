@@ -1,0 +1,110 @@
+[
+  {
+    "condition": "A",
+    "seed": 0,
+    "passed": true,
+    "states": 40,
+    "max_absolute_error": 0.000244140625,
+    "rtol": 1e-05,
+    "atol": 1e-05
+  },
+  {
+    "condition": "B",
+    "seed": 0,
+    "passed": true,
+    "states": 40,
+    "max_absolute_error": 6.103515625e-05,
+    "rtol": 1e-05,
+    "atol": 1e-05
+  },
+  {
+    "condition": "C",
+    "seed": 0,
+    "passed": true,
+    "states": 40,
+    "max_absolute_error": 6.103515625e-05,
+    "rtol": 1e-05,
+    "atol": 1e-05
+  },
+  {
+    "condition": "D",
+    "seed": 0,
+    "passed": true,
+    "states": 40,
+    "max_absolute_error": 4.57763671875e-05,
+    "rtol": 1e-05,
+    "atol": 1e-05
+  },
+  {
+    "condition": "A",
+    "seed": 1,
+    "passed": true,
+    "states": 40,
+    "max_absolute_error": 0.000244140625,
+    "rtol": 1e-05,
+    "atol": 1e-05
+  },
+  {
+    "condition": "B",
+    "seed": 1,
+    "passed": true,
+    "states": 40,
+    "max_absolute_error": 9.1552734375e-05,
+    "rtol": 1e-05,
+    "atol": 1e-05
+  },
+  {
+    "condition": "C",
+    "seed": 1,
+    "passed": true,
+    "states": 40,
+    "max_absolute_error": 6.103515625e-05,
+    "rtol": 1e-05,
+    "atol": 1e-05
+  },
+  {
+    "condition": "D",
+    "seed": 1,
+    "passed": true,
+    "states": 40,
+    "max_absolute_error": 4.57763671875e-05,
+    "rtol": 1e-05,
+    "atol": 1e-05
+  },
+  {
+    "condition": "A",
+    "seed": 2,
+    "passed": true,
+    "states": 40,
+    "max_absolute_error": 0.000244140625,
+    "rtol": 1e-05,
+    "atol": 1e-05
+  },
+  {
+    "condition": "B",
+    "seed": 2,
+    "passed": true,
+    "states": 40,
+    "max_absolute_error": 9.1552734375e-05,
+    "rtol": 1e-05,
+    "atol": 1e-05
+  },
+  {
+    "condition": "C",
+    "seed": 2,
+    "passed": true,
+    "states": 40,
+    "max_absolute_error": 6.103515625e-05,
+    "rtol": 1e-05,
+    "atol": 1e-05
+  },
+  {
+    "condition": "D",
+    "seed": 2,
+    "passed": true,
+    "states": 40,
+    "max_absolute_error": 6.103515625e-05,
+    "rtol": 1e-05,
+    "atol": 1e-05
+  }
+]

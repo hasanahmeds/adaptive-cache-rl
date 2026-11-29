@@ -1,0 +1,86 @@
+{
+  "trace_id": "validation_combined_0_1",
+  "split": "validation",
+  "family": "combined",
+  "index": 1,
+  "seed_key": [
+    2202,
+    0,
+    3,
+    1
+  ],
+  "interval": 1000,
+  "scan_length": 48,
+  "generation_seconds": 0.07267214900093677,
+  "sha256": "ed50207811a34d222df282a53f54a737ed65b9ef0cd141e11ac4bc98857399a9",
+  "events": [
+    {
+      "index": 500,
+      "type": "scan_start"
+    },
+    {
+      "index": 548,
+      "type": "scan_end"
+    },
+    {
+      "index": 1000,
+      "type": "shift"
+    },
+    {
+      "index": 1500,
+      "type": "scan_start"
+    },
+    {
+      "index": 1548,
+      "type": "scan_end"
+    },
+    {
+      "index": 2000,
+      "type": "shift"
+    },
+    {
+      "index": 2500,
+      "type": "scan_start"
+    },
+    {
+      "index": 2548,
+      "type": "scan_end"
+    },
+    {
+      "index": 3000,
+      "type": "shift"
+    },
+    {
+      "index": 3500,
+      "type": "scan_start"
+    },
+    {
+      "index": 3548,
+      "type": "scan_end"
+    },
+    {
+      "index": 4000,
+      "type": "shift"
+    },
+    {
+      "index": 4500,
+      "type": "scan_start"
+    },
+    {
+      "index": 4548,
+      "type": "scan_end"
+    },
+    {
+      "index": 5000,
+      "type": "shift"
+    },
+    {
+      "index": 5500,
+      "type": "scan_start"
+    },
+    {
+      "index": 5548,
+      "type": "scan_end"
+    }
+  ]
+}

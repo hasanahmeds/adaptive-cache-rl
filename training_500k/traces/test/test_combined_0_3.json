@@ -1,0 +1,134 @@
+{
+  "trace_id": "test_combined_0_3",
+  "split": "test",
+  "family": "combined",
+  "index": 3,
+  "seed_key": [
+    6606,
+    0,
+    3,
+    3
+  ],
+  "interval": 600,
+  "scan_length": 128,
+  "generation_seconds": 0.059841771000719746,
+  "sha256": "e6c75c5e0f9196bf94e8e7f4e157878b67f39d0c79330b08f16b13b8f71d9a39",
+  "events": [
+    {
+      "index": 300,
+      "type": "scan_start"
+    },
+    {
+      "index": 428,
+      "type": "scan_end"
+    },
+    {
+      "index": 600,
+      "type": "shift"
+    },
+    {
+      "index": 900,
+      "type": "scan_start"
+    },
+    {
+      "index": 1028,
+      "type": "scan_end"
+    },
+    {
+      "index": 1200,
+      "type": "shift"
+    },
+    {
+      "index": 1500,
+      "type": "scan_start"
+    },
+    {
+      "index": 1628,
+      "type": "scan_end"
+    },
+    {
+      "index": 1800,
+      "type": "shift"
+    },
+    {
+      "index": 2100,
+      "type": "scan_start"
+    },
+    {
+      "index": 2228,
+      "type": "scan_end"
+    },
+    {
+      "index": 2400,
+      "type": "shift"
+    },
+    {
+      "index": 2700,
+      "type": "scan_start"
+    },
+    {
+      "index": 2828,
+      "type": "scan_end"
+    },
+    {
+      "index": 3000,
+      "type": "shift"
+    },
+    {
+      "index": 3300,
+      "type": "scan_start"
+    },
+    {
+      "index": 3428,
+      "type": "scan_end"
+    },
+    {
+      "index": 3600,
+      "type": "shift"
+    },
+    {
+      "index": 3900,
+      "type": "scan_start"
+    },
+    {
+      "index": 4028,
+      "type": "scan_end"
+    },
+    {
+      "index": 4200,
+      "type": "shift"
+    },
+    {
+      "index": 4500,
+      "type": "scan_start"
+    },
+    {
+      "index": 4628,
+      "type": "scan_end"
+    },
+    {
+      "index": 4800,
+      "type": "shift"
+    },
+    {
+      "index": 5100,
+      "type": "scan_start"
+    },
+    {
+      "index": 5228,
+      "type": "scan_end"
+    },
+    {
+      "index": 5400,
+      "type": "shift"
+    },
+    {
+      "index": 5700,
+      "type": "scan_start"
+    },
+    {
+      "index": 5828,
+      "type": "scan_end"
+    }
+  ]
+}

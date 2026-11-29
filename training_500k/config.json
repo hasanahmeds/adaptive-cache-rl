@@ -1,0 +1,63 @@
+{
+  "profile": "extended",
+  "capacity": 32,
+  "catalog": 256,
+  "short": 32,
+  "long": 256,
+  "train_steps": 500000,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "episode_length": 4000,
+  "eval_length": 6000,
+  "eval_traces_per_family": 5,
+  "validation_traces_per_family": 2,
+  "train_intervals": [
+    800,
+    1200
+  ],
+  "train_scans": [
+    32,
+    64
+  ],
+  "validation_intervals": [
+    1000
+  ],
+  "validation_scans": [
+    48
+  ],
+  "test_intervals": [
+    600,
+    1600
+  ],
+  "test_scans": [
+    96,
+    128
+  ],
+  "event_window": 256,
+  "event_bin": 32,
+  "rolling_window": 256,
+  "learning_rate": 0.0003,
+  "gamma": 0.99,
+  "buffer_size": 50000,
+  "learning_starts": 1000,
+  "batch_size": 64,
+  "train_freq": 4,
+  "target_update_interval": 1000,
+  "exploration_fraction": 0.06,
+  "exploration_final_eps": 0.05,
+  "hidden": [
+    64,
+    64
+  ],
+  "device": "cpu",
+  "torch_threads": 1,
+  "checkpoint_every": 25000,
+  "bootstrap_reps": 1000,
+  "overhead_repeats": 3,
+  "overhead_length": 2000,
+  "fingerprint": "ef79daac2e0eb5f0",
+  "source_fingerprint": "7100edc0dff62263e413a47027d94a7d36253fdec0aa54aab1dd2930e51639ec"
+}

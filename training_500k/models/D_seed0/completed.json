@@ -1,0 +1,32 @@
+{
+  "condition": "D",
+  "seed": 0,
+  "enhanced": true,
+  "order": "ordered",
+  "steps": 500000,
+  "seconds": 1096.815547529,
+  "requests_per_second": 455.8651644995759,
+  "q_parameters": 5249,
+  "q_weight_bytes": 20996,
+  "replay_allocated_array_bytes": 55000000,
+  "config_fingerprint": "ef79daac2e0eb5f0",
+  "weights_sha256": "ebf5c1804449ae4238993242643009394d24ed245890cba9d7a34fd03fbe1557",
+  "model_sha256": "ee629d44dfc3182797729c9275a86aa6d2bfd27ecde7ae654fd7144c90a2df34",
+  "device": "cpu",
+  "runtime": {
+    "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "processor": "x86_64",
+    "torch": "2.14.1+cpu",
+    "cuda_available": false,
+    "gpu": null,
+    "packages": {
+      "stable-baselines3": "2.6.0",
+      "gymnasium": "1.1.1",
+      "numpy": "2.4.6",
+      "pandas": "2.2.3",
+      "matplotlib": "3.10.0",
+      "reportlab": "4.5.1"
+    }
+  }
+}

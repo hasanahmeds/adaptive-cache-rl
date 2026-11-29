@@ -1,0 +1,17 @@
+{
+  "trace_id": "validation_stationary_0_1",
+  "split": "validation",
+  "family": "stationary",
+  "index": 1,
+  "seed_key": [
+    2202,
+    0,
+    0,
+    1
+  ],
+  "interval": 1000,
+  "scan_length": 48,
+  "generation_seconds": 0.06970967800043582,
+  "sha256": "9406736141cf540f40f13c3f11ca8eb57b515bf48bbf0688e8f12e2b6b84bf9c",
+  "events": []
+}

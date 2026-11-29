@@ -1,0 +1,30 @@
+test_only_budget_and_exploration_fraction_change (test_budget_extension.BudgetExtensionTests.test_only_budget_and_exploration_fraction_change) ... ok
+test_new_capacities_have_valid_action_counts (test_capacity_probe.CapacityProbeTests.test_new_capacities_have_valid_action_counts) ... ok
+test_rebuilt_trained_size_matches_original (test_capacity_probe.CapacityProbeTests.test_rebuilt_trained_size_matches_original) ... ok
+test_completed_models_require_explicit_resume (test_capacity_probe.FreshRunGuardTests.test_completed_models_require_explicit_resume) ... ok
+test_archive_path_escape_rejected (test_final_checks.FinalChecks.test_archive_path_escape_rejected) ... ok
+test_logging_preserves_training_weights (test_final_checks.FinalChecks.test_logging_preserves_training_weights) ... ok
+test_short_duplicate_training_is_repeatable (test_final_checks.FinalChecks.test_short_duplicate_training_is_repeatable) ... ok
+test_both_layouts_before_and_after_updates (test_shared_policy.SharedTests.test_both_layouts_before_and_after_updates) ... ok
+test_actual_dqn_update_and_roundtrip (test_study.Tests.test_actual_dqn_update_and_roundtrip) ... ok
+test_all_profiles_keep_factorial (test_study.Tests.test_all_profiles_keep_factorial) ... ok
+test_baseline_frequency_rules (test_study.Tests.test_baseline_frequency_rules) ... ok
+test_belady_exhaustive (test_study.Tests.test_belady_exhaustive) ... ok
+test_bootstrap_preserves_constant_paired_difference (test_study.Tests.test_bootstrap_preserves_constant_paired_difference) ... ok
+test_delayed_credit (test_study.Tests.test_delayed_credit) ... ok
+test_event_window_stops_at_next_event (test_study.Tests.test_event_window_stops_at_next_event) ... ok
+test_gym_and_sb3 (test_study.Tests.test_gym_and_sb3) ... ok
+test_histories_exclude_current (test_study.Tests.test_histories_exclude_current) ... ok
+test_invariants (test_study.Tests.test_invariants) ... ok
+test_lru_example (test_study.Tests.test_lru_example) ... ok
+test_no_future_leakage (test_study.Tests.test_no_future_leakage) ... ok
+test_reset_terminal_invalid (test_study.Tests.test_reset_terminal_invalid) ... ok
+test_reward_and_stable_slots (test_study.Tests.test_reward_and_stable_slots) ... ok
+test_scan_uniqueness_and_events (test_study.Tests.test_scan_uniqueness_and_events) ... ok
+test_shuffle_counts_and_pairing (test_study.Tests.test_shuffle_counts_and_pairing) ... ok
+test_splits_and_reproducibility (test_study.Tests.test_splits_and_reproducibility) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 24.770s
+
+OK

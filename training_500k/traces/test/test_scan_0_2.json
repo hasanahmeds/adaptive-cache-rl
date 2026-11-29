@@ -1,0 +1,50 @@
+{
+  "trace_id": "test_scan_0_2",
+  "split": "test",
+  "family": "scan",
+  "index": 2,
+  "seed_key": [
+    6606,
+    0,
+    2,
+    2
+  ],
+  "interval": 1600,
+  "scan_length": 96,
+  "generation_seconds": 0.07247754799936956,
+  "sha256": "b5382058b8798b3d6e13ecdf5fc1161fe26d6b6d42a3466decff3a3de2264815",
+  "events": [
+    {
+      "index": 800,
+      "type": "scan_start"
+    },
+    {
+      "index": 896,
+      "type": "scan_end"
+    },
+    {
+      "index": 2400,
+      "type": "scan_start"
+    },
+    {
+      "index": 2496,
+      "type": "scan_end"
+    },
+    {
+      "index": 4000,
+      "type": "scan_start"
+    },
+    {
+      "index": 4096,
+      "type": "scan_end"
+    },
+    {
+      "index": 5600,
+      "type": "scan_start"
+    },
+    {
+      "index": 5696,
+      "type": "scan_end"
+    }
+  ]
+}
