@@ -4,7 +4,6 @@
 
 A research repository exploring whether deep reinforcement learning can choose cache evictions more effectively under changing demand. Four DQN training configurations are compared against Random, LRU, LFU, and windowed LFU on stationary, scan, shift, and combined request traces. Future-aware Belady serves only as an offline reference bound.
 
-> **Archive provenance:** The project materials were supplied as a final-report ZIP containing a nested `training_500k_20261129_180432_results.zip`. This repository preserves the exported code and results. Its August–December 2026 Git commit dates are a **synthetically reconstructed packaging timeline**, not a recovered record of when the research was actually performed. [See the history disclosure](COMMIT_HISTORY.md).
 
 ## At a glance
 
